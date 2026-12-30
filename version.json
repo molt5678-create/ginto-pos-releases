@@ -1,0 +1,12 @@
+{
+  "version": "1.1.0",
+  "buildDate": "2026-12-30",
+  "releaseNotes": [
+    "Isolated multi-shop workspaces with guided First-Time Business Setup Wizard",
+    "Automatic in-app update checker with safe SQLite/IndexedDB preservation",
+    "Public About, Privacy Policy (Google Drive limited-use), Terms & Data Deletion pages",
+    "Simplified Super Admin login, 1-click device pairing, 4-state sync status & 30-day bill expiry"
+  ],
+  "minSupportedVersion": "1.0.0",
+  "forceReload": false
+}
