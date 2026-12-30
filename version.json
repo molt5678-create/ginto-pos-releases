@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "buildDate": "2026-12-30",
   "releaseNotes": [
-    "Empty-database MySQL isolation in /admin/ with default plan seeding",
-    "Calm 5-step License Request & 6-step Setup wizards with auto city detection",
-    "Username + Password shop login with globally unique usernames & prefill",
-    "Neutral Ginto POS / Ginto Demo Cafe branding, selectable diet badges & v1.1.1 auto-updater"
+    "Single 4-digit numeric PIN login & mandatory first-time PIN change prompt",
+    "Change 4-Digit PIN card in Settings & Staff Account Security",
+    "Android System Browser Google Drive OAuth deep-link support & safe status-bar padding",
+    "Production build hides Testing Tools cleanly & blocks duplicate access requests"
   ],
   "minSupportedVersion": "1.0.0",
   "forceReload": false,
