@@ -1,14 +1,18 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "buildDate": "2026-12-30",
   "releaseNotes": [
-    "Single 4-digit numeric PIN login & mandatory first-time PIN change prompt",
-    "Change 4-Digit PIN card in Settings & Staff Account Security",
-    "Android System Browser Google Drive OAuth deep-link support & safe status-bar padding",
-    "Production build hides Testing Tools cleanly & blocks duplicate access requests"
+    "Server-backed setup completion flag & prefilled 6-step Business Setup Wizard",
+    "One-click Clear Entire Menu & Multi-Select bulk delete (bills stay safe)",
+    "Self-hosted online OTA web bundle updates via Hostinger without APK reinstalls",
+    "Safe-area layout polish & permanent release APK signing configuration"
   ],
   "minSupportedVersion": "1.0.0",
   "forceReload": false,
   "releaseUrl": "",
-  "androidApkUrl": ""
+  "androidApkUrl": "",
+  "bundleVersion": "1.1.3",
+  "bundleUrl": "https://ginto.dzicardz.com/ota/ginto-web-v1.1.3.zip",
+  "bundleChecksum": "36d7867a1d57dcd5a8150e69e251f6d5065ee0d263aa176303536ebaec7fc1e8",
+  "minNativeVersion": "1.1.3"
 }
