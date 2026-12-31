@@ -1,9 +1,9 @@
-# Ginto POS v1.1.6 — Complete & Live (Web + Android Capacitor + Self-Hosted OTA)
+# Ginto POS v1.1.7 — Complete & Live (Landing Page + Web + Android Capacitor + Self-Hosted OTA)
 
-> **Status:** Complete & Live (Phases 1–13 core platform live on Web & Hostinger API; Android Capacitor v8 project synced with self-hosted `@capgo/capacitor-updater` v8 live OTA updates and release signing support).
+> **Status:** Complete & Live (Public Product Landing Page at https://ginto.dzicardz.com/, Multi-Tenant POS App, Hostinger Cloud Sync & 30-Day `/b/` Links, Google Drive Backup & Photo Storage, and Android Capacitor APK + Self-Hosted OTA).
 
+- **Live Website & App:** https://ginto.dzicardz.com/ (`?view=login` for Shop PIN Login, `/admin/` for Master Admin)
 - **Live Interactive Demo (Portfolio):** https://molt5678-create.github.io/ginto-pos-releases/
-- **Live Production App:** https://ginto.dzicardz.com/
 - **Public Portfolio Demo & Releases Repo:** https://github.com/molt5678-create/ginto-pos-releases
 
 ## Core Platform Capabilities
