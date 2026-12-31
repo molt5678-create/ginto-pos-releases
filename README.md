@@ -1,4 +1,4 @@
-# Ginto POS v1.1.4 — Complete & Live (Web + Android Capacitor + Self-Hosted OTA)
+# Ginto POS v1.1.6 — Complete & Live (Web + Android Capacitor + Self-Hosted OTA)
 
 > **Status:** Complete & Live (Phases 1–13 core platform live on Web & Hostinger API; Android Capacitor v8 project synced with self-hosted `@capgo/capacitor-updater` v8 live OTA updates and release signing support).
 

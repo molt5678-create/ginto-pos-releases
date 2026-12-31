@@ -1,18 +1,18 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "buildDate": "2026-12-31",
   "releaseNotes": [
-    "Decoupled Menu Browser from POS cart (no accidental item counting)",
-    "Full Indian GST (Unregistered / Composition / Regular) & 14-digit FSSAI compliance",
-    "Per-outlet Business Bill Info & 58mm/80mm Receipt Designer with live EN/GU/HI preview",
-    "Real outlet shop name & next bill number preview in Checkout (no DRAFT/#-- placeholders)"
+    "Proportional Cafe Logo compression & rendering across Header, Login, Receipts & /b/ links",
+    "Explicit Save Branding, GST & FSSAI + bidirectional Web <-> Mobile logo sync",
+    "Receipt Designer moved to Printer & WhatsApp; Change PIN moved to bottom with popup modal",
+    "Redesigned compact mobile Login Screen fitting keypad + Register in one viewport"
   ],
   "minSupportedVersion": "1.0.0",
   "forceReload": false,
   "releaseUrl": "",
   "androidApkUrl": "",
-  "bundleVersion": "1.1.5",
-  "bundleUrl": "https://ginto.dzicardz.com/ota/ginto-web-v1.1.5.zip",
-  "bundleChecksum": "1614a1b4795ae9acfab3818a44fcc611525c150a89143956d0d1405e701a271b",
+  "bundleVersion": "1.1.6",
+  "bundleUrl": "https://ginto.dzicardz.com/ota/ginto-web-v1.1.6.zip",
+  "bundleChecksum": "dfc1d5190dde6862ace7e2e5e9d8f2dfafe1bc33a693fde0a56882d5b68ea7ec",
   "minNativeVersion": "1.1.3"
 }
