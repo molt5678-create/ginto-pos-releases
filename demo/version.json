@@ -1,0 +1,18 @@
+{
+  "version": "1.1.5",
+  "buildDate": "2026-12-31",
+  "releaseNotes": [
+    "Decoupled Menu Browser from POS cart (no accidental item counting)",
+    "Full Indian GST (Unregistered / Composition / Regular) & 14-digit FSSAI compliance",
+    "Per-outlet Business Bill Info & 58mm/80mm Receipt Designer with live EN/GU/HI preview",
+    "Real outlet shop name & next bill number preview in Checkout (no DRAFT/#-- placeholders)"
+  ],
+  "minSupportedVersion": "1.0.0",
+  "forceReload": false,
+  "releaseUrl": "",
+  "androidApkUrl": "",
+  "bundleVersion": "1.1.5",
+  "bundleUrl": "https://ginto.dzicardz.com/ota/ginto-web-v1.1.5.zip",
+  "bundleChecksum": "1614a1b4795ae9acfab3818a44fcc611525c150a89143956d0d1405e701a271b",
+  "minNativeVersion": "1.1.3"
+}

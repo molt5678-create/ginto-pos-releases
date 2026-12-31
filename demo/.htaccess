@@ -1,0 +1,20 @@
+Options -Indexes
+RewriteEngine On
+
+# Block direct browser access to private PHP config, helpers, SQL, and logs
+RewriteRule ^backend/(config\.php|db\.php|auth_middleware\.php|cleanup_guard\.php|migrations/|.*\.sql$|.*\.log$) - [F,L,NC]
+
+# Route clean /api/* and /b/<token> links into backend/
+RewriteRule ^api/(.*)$ backend/api/$1 [L,QSA]
+RewriteRule ^b/([A-Za-z0-9_-]*)/?$ backend/b/index.php?t=$1 [L,QSA]
+
+AddType application/wasm .wasm
+
+<IfModule mod_headers.c>
+  # Allow Google Identity Services OAuth popup to return Drive access tokens cleanly
+  Header set Cross-Origin-Opener-Policy "same-origin-allow-popups"
+
+  <FilesMatch "^(index\.html|version\.json)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+  </FilesMatch>
+</IfModule>
